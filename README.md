@@ -298,6 +298,7 @@ Sensor Fusion:
 * [Build a Radar](https://llx.mit.edu/courses/course-v1:MITLL+MITLLx01+Q2_2019/about)
 * [Radar Systems Engineering](http://radar-course.org/)
 * [Adaptive Antennas and Phased Arrays](https://www.ll.mit.edu/outreach/adaptive-antennas-and-phased-arrays-online-course)
+* [RadarHPE-Toolbox: from the raw mmWave radar signal to a 3D human pose](https://dandongexpress.github.io/RadarHPE-Toolbox/)
 
 ### Signal Processing
 * [Introduction to mmwaveSensing: FMCW Radars](https://training.ti.com/sites/default/files/docs/mmwaveSensing-FMCW-offlineviewing_0.pdf)
@@ -896,6 +897,11 @@ Cameras and mmWave Radars [Paper](https://www.research.ed.ac.uk/en/publications/
 
 ### Distributed
 * 2022-Exploiting Radar Data Domains for Classification with Spatially Distributed Nodes [Paper](https://research.tudelft.nl/en/publications/exploiting-radar-data-domains-for-classification-with-spatially-d)
+
+### Pose Estimation
+* 2026-Doppler Prompting for Stable mmWave-based Human Pose Estimation __`ICML`__; [Paper](https://arxiv.org/abs/2605.13233); [Code](https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation)
+* 2026-Why Learn What Physics Already Knows? Realizing Agile mmWave-based Human Pose Estimation via Physics-Guided Preprocessing __`ICME`__; [Paper](https://arxiv.org/abs/2603.08236); [Code](https://github.com/DandongExpress/Agile-MmWave-Hpe)
+* 2026-Person Parametric Physics-informed Representation for mmWave-based Human Pose Estimation __`IMWUT`__; [Paper](https://arxiv.org/abs/2512.23054); [Code](https://github.com/DandongExpress/PPPR)
 
 
 
